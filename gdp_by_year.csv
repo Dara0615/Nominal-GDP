@@ -1,0 +1,222 @@
+Rank,Country,GDP 2025,GDP 2024,GDP 2023,Region
+1,Sri Lanka,989642024.0,98963.0,84364.0,Asia
+2,Lebanon,282802024.0,200792023.0,27464.0,Asia
+3,Afghanistan,180802024.0,171522023.0,16417.0,Asia
+4,Palestine,137112024.0,13711.0,17396.0,Asia
+5,United States,30615743.0,28750956.0,27720700.0,North America
+6,China,19398577.0,18743803.0,17794782.0,Asia
+7,Germany,5013574.0,4685593.0,4525704.0,Europe
+8,Japan,4279828.0,4027598.0,4204495.0,Asia
+9,India,4125213.0,3909892.0,3575778.0,Asia
+10,United Kingdom,3958780.0,3686033.0,3380855.0,Europe
+11,France,3361557.0,3160443.0,3051832.0,Europe
+12,Italy,2543677.0,2380825.0,2300941.0,Europe
+13,Russia,2540656.0,2173836.0,2008419.0,Asia
+14,Canada,2283599.0,2243637.0,2142471.0,North America
+15,Brazil,2256910.0,2185822.0,2191132.0,South America
+16,Spain,1891371.0,1725672.0,1620091.0,Europe
+17,Mexico,1862740.0,1856366.0,1793799.0,North America
+18,South Korea,1858572.0,1875388.0,1839058.0,Asia
+19,Australia,1829508.0,1757022.0,1775628.0,Oceania
+20,Turkey,1565471.0,1359124.0,1118253.0,Asia
+21,Indonesia,1443256.0,1396300.0,1371171.0,Asia
+22,Netherlands,1320635.0,1214928.0,1154361.0,Europe
+23,Saudi Arabia,1268535.0,1239805.0,1067583.0,Asia
+24,Poland,1039619.0,917767.0,809201.0,Europe
+25,Switzerland,1002666.0,936564.0,894425.0,Europe
+26,Taiwan,884387.0,,,Asia
+27,Belgium,716980.0,671370.0,644783.0,Europe
+28,Ireland,708771.0,609157.0,551395.0,Europe
+29,Argentina,683371.0,638365.0,646075.0,South America
+30,Sweden,662318.0,603715.0,584960.0,Europe
+31,Israel,610752.0,540380.0,513611.0,Asia
+32,Singapore,574185.0,547387.0,501428.0,Asia
+33,United Arab Emirates,569097.0,552325.0,514130.0,Asia
+34,Austria,566456.0,534791.0,511685.0,Europe
+35,Thailand,561093.0,526518.0,514945.0,Asia
+36,Norway,517102.0,483593.0,485311.0,Europe
+37,Philippines,494158.0,461618.0,437146.0,Asia
+38,Vietnam,484726.0,476388.0,429717.0,Asia
+39,Bangladesh,475011.0,450119.0,422431.0,Asia
+40,Malaysia,470572.0,422227.0,399649.0,Asia
+41,Denmark,459612.0,424525.0,407092.0,Europe
+42,Colombia,438121.0,418818.0,363540.0,South America
+43,Hong Kong,428233.0,406863.0,380812.0,Asia
+44,South Africa,426383.0,401145.0,377782.0,Africa
+45,Romania,422508.0,382564.0,350776.0,Europe
+46,Pakistan,410495.0,371570.0,337900.0,Asia
+47,Czech Republic,383384.0,347034.0,343208.0,Europe
+48,Iran,356513.0,475252.0,401596.0,Asia
+49,Egypt,349264.0,389060.0,331590.0,Africa
+50,Chile,347174.0,330267.0,335533.0,South America
+51,Portugal,337936.0,313271.0,289114.0,Europe
+52,Peru,318480.0,289222.0,267603.0,South America
+53,Finland,314724.0,298697.0,295532.0,Europe
+54,Kazakhstan,300052.0,291480.0,264293.0,Asia
+55,Algeria,288013.0,269322.0,247626.0,Africa
+56,Nigeria,285003.0,252262.0,187760.0,Africa
+57,Greece,282019.0,256238.0,243498.0,Europe
+58,Iraq,265455.0,279641.0,232107.0,Asia
+59,New Zealand,262909.0,260172.0,252176.0,Oceania
+60,Hungary,247759.0,222723.0,212657.0,Europe
+61,Qatar,222119.0,219163.0,213003.0,Asia
+62,Ukraine,209713.0,190741.0,178757.0,Europe
+63,Morocco,179612.0,160611.0,144438.0,Africa
+64,Kuwait,157469.0,160227.0,163705.0,Asia
+65,Slovakia,154587.0,140934.0,132908.0,Europe
+66,Uzbekistan,137480.0,114965.0,90889.0,Asia
+67,Kenya,136014.0,120340.0,108039.0,Africa
+68,Ecuador,130529.0,124676.0,118845.0,South America
+69,Dominican Republic,129748.0,124282.0,121444.0,North America
+70,Bulgaria,127924.0,113343.0,102397.0,Europe
+71,Puerto Rico,126546.0,126030.0,117902.0,North America
+72,Guatemala,120850.0,113200.0,104451.0,North America
+73,Angola,115167.0,100999.0,90552.0,Africa
+74,Ghana,111963.0,82308.0,76370.0,Africa
+75,Ethiopia,109492.0,149740.0,159746.0,Africa
+76,Oman,105190.0,107137.0,105896.0,Asia
+77,Croatia,103901.0,92984.0,84391.0,Europe
+78,Costa Rica,102637.0,95350.0,86498.0,North America
+79,Luxembourg,100642.0,93280.0,85755.0,Europe
+80,Serbia,100048.0,90098.0,75187.0,Europe
+81,Ivory Coast,99207.0,87113.0,78789.0,Africa
+82,Lithuania,95274.0,84869.0,79790.0,Europe
+83,Panama,90408.0,86524.0,83382.0,North America
+84,Tanzania,87444.0,78844.0,78353.0,Africa
+85,Belarus,85739.0,75962.0,71857.0,Europe
+86,Uruguay,84986.0,80962.0,77236.0,South America
+87,Venezuela,82767.0,119803.0,139395.0,South America
+88,DR Congo,82262.0,70962.0,69338.0,Africa
+89,Slovenia,79221.0,72972.0,69148.0,Europe
+90,Azerbaijan,76390.0,74316.0,72356.0,Asia
+91,Turkmenistan,72119.0,51387.0,59887.0,Asia
+92,Uganda,64993.0,53912.0,51023.0,Africa
+93,Cameroon,60577.0,53297.0,49279.0,Africa
+94,Myanmar,60561.0,74068.0,62084.0,Asia
+95,Tunisia,59069.0,51332.0,48541.0,Africa
+96,Bolivia,57086.0,54881.0,45135.0,South America
+97,Jordan,56157.0,53352.0,50814.0,Asia
+98,Zimbabwe,53310.0,41539.0,30368.0,Africa
+99,Macau,52379.0,49467.0,45803.0,Asia
+100,Cambodia,48802.0,46353.0,42824.0,Asia
+101,Libya,47941.0,48487.0,44030.0,Africa
+102,Latvia,47880.0,43684.0,42248.0,Europe
+103,Paraguay,47398.0,44458.0,42955.0,South America
+104,Bahrain,47391.0,47110.0,44662.0,Asia
+105,Estonia,46763.0,43130.0,41291.0,Europe
+106,Nepal,45513.0,42914.0,40484.0,Asia
+107,Cyprus,39943.0,37635.0,33887.0,Asia
+108,Honduras,39445.0,37094.0,34401.0,North America
+109,Iceland,38386.0,33255.0,31325.0,Europe
+110,Georgia,37403.0,34189.0,30536.0,Asia
+111,Senegal,36839.0,32808.0,30408.0,Africa
+112,El Salvador,36587.0,35365.0,34016.0,North America
+113,Sudan,35897.0,49672.0,34021.0,Africa
+114,Bosnia and Herzegovina,33237.0,29614.0,27515.0,Europe
+115,Papua New Guinea,32714.0,31800.0,31020.0,Oceania
+116,Haiti,30908.0,25224.0,19841.0,North America
+117,Albania,29939.0,27046.0,22978.0,Europe
+118,Zambia,29369.0,25303.0,27578.0,Africa
+119,Armenia,27859.0,25955.0,24219.0,Asia
+120,Malta,27745.0,24972.0,22212.0,Europe
+121,Guinea,27515.0,25009.0,23006.0,Africa
+122,Burkina Faso,26866.0,23125.0,20325.0,Africa
+123,Trinidad and Tobago,26002.0,25634.0,25489.0,North America
+124,Mali,25591.0,26795.0,20662.0,Africa
+125,Mongolia,25105.0,23795.0,19872.0,Asia
+126,Guyana,25064.0,24663.0,16683.0,South America
+127,Mozambique,24726.0,22745.0,20954.0,Africa
+128,Benin,24402.0,21483.0,19673.0,Africa
+129,Jamaica,23137.0,22014.0,19423.0,North America
+130,Niger,22969.0,19876.0,16819.0,Africa
+131,Chad,21592.0,19519.0,17643.0,Africa
+132,Gabon,21455.0,20896.0,20056.0,Africa
+133,Nicaragua,20689.0,19694.0,17829.0,North America
+134,Kyrgyzstan,20160.0,17478.0,13988.0,Asia
+135,Moldova,19620.0,18200.0,16542.0,Europe
+136,Madagascar,19377.0,17421.0,15870.0,Africa
+137,Botswana,19186.0,19402.0,19396.0,Africa
+138,North Macedonia,18783.0,16952.0,15764.0,Europe
+139,Tajikistan,17032.0,14205.0,12061.0,Asia
+140,Laos,16934.0,16503.0,15008.0,Asia
+141,Bahamas,16393.0,15833.0,14338.0,North America
+142,Mauritius,15730.0,14938.0,14397.0,Africa
+143,Congo,15695.0,15720.0,14167.0,Africa
+144,Brunei,15565.0,15341.0,15128.0,Asia
+145,Malawi,14975.0,11316.0,12627.0,Africa
+146,Rwanda,14771.0,14252.0,14097.0,Africa
+147,Namibia,14686.0,13372.0,12351.0,Africa
+148,Equatorial Guinea,13467.0,12766.0,12117.0,Africa
+149,Somalia,12944.0,11967.0,10969.0,Africa
+150,Kosovo,12672.0,11197.0,10467.0,Europe
+151,Mauritania,11953.0,10908.0,10652.0,Africa
+152,Togo,10951.0,10651.0,9278.0,Africa
+153,Liechtenstein,9424.0,82392023.0,7965.0,Europe
+154,Montenegro,9353.0,8270.0,7530.0,Europe
+155,Sierra Leone,8639.0,6971.0,6412.0,Africa
+156,Maldives,7676.0,7062.0,6591.0,Asia
+157,Barbados,7559.0,7498.0,6721.0,North America
+158,Burundi,7025.0,3082.0,3960.0,Africa
+159,Fiji,6336.0,5968.0,5442.0,Oceania
+160,Eswatini,5201.0,4859.0,4574.0,Africa
+161,Liberia,5182.0,4779.0,5039.0,Africa
+162,South Sudan,4979.0,,4629.0,Africa
+163,Djibouti,4613.0,4152.0,4000.0,Africa
+164,Suriname,4496.0,4417.0,3759.0,South America
+165,Andorra,4408.0,4040.0,3785.0,Europe
+166,Aruba,4319.0,4266.0,3649.0,North America
+167,Bhutan,3408.0,30132023.0,3019.0,Asia
+168,Central African Republic,3300.0,2751.0,2555.0,Africa
+169,Belize,3297.0,3204.0,3079.0,North America
+170,Cape Verde,2915.0,2725.0,2591.0,Africa
+171,Saint Lucia,2659.0,2549.0,2430.0,North America
+172,Gambia,2497.0,2405.0,2401.0,Africa
+173,Guinea-Bissau,2474.0,2218.0,1841.0,Africa
+174,Lesotho,2390.0,2272.0,2118.0,Africa
+175,Antigua and Barbuda,2340.0,2208.0,2033.0,North America
+176,San Marino,2241.0,20282023.0,1987.0,Europe
+177,Seychelles,2230.0,2167.0,2141.0,Africa
+178,Timor-Leste,2125.0,1866.0,2080.0,Asia
+179,Solomon Islands,1904.0,1584.0,1633.0,Oceania
+180,Comoros,1613.0,1441.0,1448.0,Africa
+181,Grenada,1458.0,1372.0,1317.0,North America
+182,Samoa,1248.0,1176.0,1032.0,Oceania
+183,Saint Vincent and the Grenadines,1238.0,1157.0,1091.0,North America
+184,Saint Kitts and Nevis,1141.0,1122.0,1058.0,North America
+185,Vanuatu,1119.0,1118.0,1119.0,Oceania
+186,São Tomé and Príncipe,976.0,822.0,684.0,Africa
+187,Dominica,748.0,689.0,651.0,North America
+188,Tonga,587.0,5912023.0,508.0,Oceania
+189,Micronesia,495.0,471.0,460.0,Oceania
+190,Palau,341.0,2772023.0,282.0,Oceania
+191,Kiribati,321.0,308.0,289.0,Oceania
+192,Marshall Islands,302.0,290.0,270.0,Oceania
+193,Nauru,172.0,163.0,176.0,Oceania
+194,Tuvalu,58.0,622023.0,68.0,Oceania
+195,American Samoa,,8712022.0,,Oceania
+196,Anguilla,,,416.0,North America
+197,Bermuda,,9234.0,8142.0,North America
+198,British Virgin Islands,,,1506.0,North America
+199,Cayman Islands,,72412023.0,7127.0,North America
+200,Channel Islands,,125082023.0,,Europe
+201,Cook Islands,,,366.0,Oceania
+202,Cuba,,,201986.0,North America
+203,Curaçao,,3561.0,3281.0,North America
+204,Eritrea,,,2275.0,Africa
+205,Faroe Islands,,4053.0,,Europe
+206,French Polynesia,,6324.0,6398.0,Oceania
+207,Greenland,,33272023.0,3041.0,North America
+208,Guam,,69102022.0,,Oceania
+209,Isle of Man,,74312022.0,,Europe
+210,Monaco,,11126.0,9995.0,Europe
+211,Montserrat,,,80.0,North America
+212,New Caledonia,,8549.0,10140.0,Oceania
+213,North Korea,,,16447.0,Asia
+214,Northern Mariana Islands,,10962022.0,,Oceania
+215,Saint Martin,,6492021.0,,North America
+216,Sint Maarten,,1798.0,1677.0,North America
+217,Syria,,236232022.0,29028.0,Asia
+218,Turks and Caicos Islands,,1745.0,1402.0,North America
+219,U.S. Virgin Islands,,46722022.0,,North America
+220,Yemen,,,8758.0,Asia
+221,Zanzibar,,,2483.0,Africa
